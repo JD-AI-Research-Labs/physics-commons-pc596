@@ -1,0 +1,5 @@
+Coulomb remainder > 0.026, mixed coefficient < 0.92
+Sobolev product < 0.261, high-energy multiplier < 0.627
+Field coefficient > 5.44, nuclear surplus coefficient > 100
+1024 closed cells, minimum slack > 284104 millionths
+PASS: scalar estimate for one electron and any finite number of nuclei
